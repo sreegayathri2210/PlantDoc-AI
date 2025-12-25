@@ -1,0 +1,12 @@
+# Ignore datasets and generated artifacts
+data/
+models/
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+venv/
+.env
